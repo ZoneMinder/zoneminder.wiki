@@ -1,3 +1,1 @@
-![Dashboard](https://cloud.gnulnx.net/public.php?service=files&t=2eeeb5443c33c1bb1cd2a4e4d91971ab&download&path=//dash-Fri%20Aug%20%209%2015%3A14%3A38%20EDT%202013.png)
-![Events](https://cloud.gnulnx.net/public.php?service=files&t=2eeeb5443c33c1bb1cd2a4e4d91971ab&download&path=//events-Fri%20Aug%20%209%2015%3A13%3A44%20EDT%202013.png)
-![Options](https://cloud.gnulnx.net/public.php?service=files&t=2eeeb5443c33c1bb1cd2a4e4d91971ab&download&path=//options-Fri%20Aug%20%209%2015%3A14%3A04%20EDT%202013.png)
+http://imgur.com/a/hrzkH
