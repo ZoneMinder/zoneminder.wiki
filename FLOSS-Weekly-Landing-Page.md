@@ -2,7 +2,7 @@
 Why hello there!  You've likely ended up here by following the link from the FLOSS Weekly show.  This page will provide you with a few bits of information to help you learn more about, use, or contribute to the project.  
 
 ## What is ZoneMinder?
-ZoneMinder is open source video surveillance software.  It works with local, usb and IP cameras, and even android phones.  The backend runs on linux and requires a basic LAMP stack.  The frontend is web-based, and can be accessed almost anywhere.
+ZoneMinder is open source video surveillance software.  It works with local, usb and IP cameras, and even android phones.  The backend runs on linux and requires a basic [Linux / Apache / MySQL / PHP (LAMP) stack](https://en.wikipedia.org/wiki/LAMP_%28software_bundle%29).  The frontend is web-based, and can be accessed almost anywhere.
 
 ZoneMinder allows you to setup "monitors" (cameras) and define detection "zones" (areas of interest), so that you'll be alerted when an "event" occurs.  You can then be alerted (or not) of events by a number of options.
 
