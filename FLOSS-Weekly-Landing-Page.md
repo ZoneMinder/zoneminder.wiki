@@ -15,3 +15,6 @@ Both options should get you to a working ZoneMinder system quickly.  The first w
 Take a look at our [issues page](https://github.com/ZoneMinder/ZoneMinder/issues), fork the project and submit pull requests!  If you're new to git and github, stop by the #zoneminder channel on freenode.net and we'd be happy to help you.
 
 If you would like to sponsor work on the project, you an do so at our [bountysource page](https://www.bountysource.com/trackers/188329-zone-minder).
+
+## What if I need help?
+The best way to get help is to join our IRC channel, #zoneminder, on the freenode network.  You can use a [web client](https://webchat.freenode.net/), or setup your IRC client of choice to connect to one of freenode's many servers.
