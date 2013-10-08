@@ -6,7 +6,7 @@ This document will details the steps required to be taken in order for a new rel
 1. Update configure.ac
 1. Update version
 1. CMakeLists.txt
-1. Tag your release.
+1. Tag your release.  If you're not using GPG, replace ```-s``` with ```-a```.
 ```
 git shortlog v1.26.3..HEAD|git tag -s -F - v1.26.4
 ```
