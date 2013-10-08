@@ -17,7 +17,11 @@ This document will details the steps required to be taken in order for a new rel
 git shortlog v1.26.3..HEAD|git tag -s -F - v1.26.4
 ```
 As we don't have a good changelog anywhere, I like to keep a shortlog of the commits with each tag and with each release.
-1. Create a github release.  I'll add more info on this as I step through it today.
+1. Push the tag
+```
+git push origin v1.26.4
+```
+1. Create a github release from that tag.  Include the shortlog in the release message surrounded in backticks to preserve formatting.
 1. Finally, bump the version number:
 ```
 kjohnson@vps:~/ZoneMinder$ git status
