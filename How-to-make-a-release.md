@@ -1,0 +1,27 @@
+## Overview
+This document will details the steps required to be taken in order for a new release to be made.  These examples assume you are releasing 1.26.4, with the previous version being 1.26.3.
+
+1. Update configure.ac
+1. Update version
+1. CMakeLists.txt
+1. Tag your release.  Copy the contents of ```git shortlog v1.26.3..HEAD``` to your clipboard.
+```
+git tag -s v1.26.4
+Enter your release message here
+blah blah blah
+---
+Paste the contents of your clipboard here (the shortlog)
+```
+1. Finally, bump the version number:
+```
+kjohnson@vps:~/ZoneMinder$ git status
+# On branch master
+nothing to commit (working directory clean)
+kjohnson@vps:~/ZoneMinder$ git pull
+kjohnson@vps:~/ZoneMinder$ git checkout gh-pages
+Switched to branch 'gh-pages'
+kjohnson@vps:~/ZoneMinder$ echo 1.26.4 > version.txt
+kjohnson@vps:~/ZoneMinder$ git add version.txt
+kjohnson@vps:~/ZoneMinder$ git commit -m 'Bumped version number to 1.26.4'
+kjohnson@vps:~/ZoneMinder$ git push origin gh-pages
+```
