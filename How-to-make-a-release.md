@@ -1,6 +1,8 @@
 ## Overview
 This document will details the steps required to be taken in order for a new release to be made.  These examples assume you are releasing 1.26.4, with the previous version being 1.26.3.
 
+
+## Make it so!
 1. Update configure.ac
 1. Update version
 1. CMakeLists.txt
