@@ -5,6 +5,10 @@ This document will details the steps required to be taken in order for a new rel
 ## Make it so!
 1. Update configure.ac
 1. Update version
+1. Update distros/debian/Changelog
+1. Update distros/debian/postinst
+1. Update distros/ubuntu1304/Changelog
+1. Update distros/ubuntu1204/postinst
 1. CMakeLists.txt
 1. Tag your release.  If you're not using GPG, replace ```-s``` with ```-a```.
 ```
