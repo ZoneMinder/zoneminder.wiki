@@ -14,6 +14,8 @@ blah blah blah
 ---
 Paste the contents of your clipboard here (the shortlog)
 ```
+As we don't have a good changelog anywhere, I like to keep a shortlog of the commits with each tag and with each release.
+1. Create a github release.  I'll add more info on this as I step through it today.
 1. Finally, bump the version number:
 ```
 kjohnson@vps:~/ZoneMinder$ git status
