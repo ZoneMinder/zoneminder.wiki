@@ -14,7 +14,7 @@ This document will details the steps required to be taken in order for a new rel
 1. CMakeLists.txt
 1. Tag your release.  If you're not using GPG, replace ```-s``` with ```-a```.
 ```
-git shortlog v1.26.3..HEAD|git tag -s -F - v1.26.4
+git shortlog --format='[%h] %s' v1.26.3..HEAD|git tag -s -F - v1.26.4
 ```
 As we don't have a good changelog anywhere, I like to keep a shortlog of the commits with each tag and with each release.
 1. Push the tag
