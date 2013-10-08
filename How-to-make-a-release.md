@@ -9,6 +9,8 @@ This document will details the steps required to be taken in order for a new rel
 1. Update distros/debian/postinst
 1. Update distros/ubuntu1204/Changelog
 1. Update distros/ubuntu1204/postinst
+1. Update "Version:" string in distros/redhat/zoneminder.cmake.el6.spec & zoneminder.el6.spec
+1. Update "Version:" string in distros/fedora/zoneminder.cmake.f19.spec & zoneminder.f19.spec
 1. CMakeLists.txt
 1. Tag your release.  If you're not using GPG, replace ```-s``` with ```-a```.
 ```
