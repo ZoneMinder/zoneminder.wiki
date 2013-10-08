@@ -6,13 +6,9 @@ This document will details the steps required to be taken in order for a new rel
 1. Update configure.ac
 1. Update version
 1. CMakeLists.txt
-1. Tag your release.  Copy the contents of ```git shortlog v1.26.3..HEAD``` to your clipboard.
+1. Tag your release.
 ```
-git tag -s v1.26.4
-Enter your release message here
-blah blah blah
----
-Paste the contents of your clipboard here (the shortlog)
+git shortlog v1.26.3..HEAD|git tag -s -F - v1.26.4
 ```
 As we don't have a good changelog anywhere, I like to keep a shortlog of the commits with each tag and with each release.
 1. Create a github release.  I'll add more info on this as I step through it today.
