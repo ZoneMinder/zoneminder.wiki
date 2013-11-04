@@ -1,4 +1,4 @@
-1. Create a ZM2 branch from Phil's ZM2 branch
+1. Create a ZM2 branch from Phil's ZM2 branch - in progress (Kyle)
 2. Troubleshoot RTSP related camera issues
 3. Continue to develop video container storage
 4. Webpage & Forum improvements (break out into more specific tasks)
