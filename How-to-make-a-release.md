@@ -3,26 +3,34 @@ This document will details the steps required to be taken in order for a new rel
 
 
 ## Make it so!
-1. Update configure.ac
-1. Update version
-1. Update distros/debian/Changelog
-1. Update distros/debian/postinst
-1. Update distros/ubuntu1204/Changelog
-1. Update distros/ubuntu1204/postinst
-1. Update "Version:" string in distros/redhat/zoneminder.cmake.el6.spec & zoneminder.el6.spec
-1. Update "Version:" string in distros/fedora/zoneminder.cmake.f19.spec & zoneminder.f19.spec
-1. CMakeLists.txt
-1. Tag your release.  If you're not using GPG, replace ```-s``` with ```-a```.
+
+### Update version files
+1. git pull
+1. Update /configure.ac
+1. Update /version
+1. Update /CMakeLists.txt
+1. git add .
+1. git commit -m 'Bumping to version $version'
+1. git push origin master
+
+### Tag your release.
+1. Create the tag
+**If you're not using GPG, replace ```-s``` with ```-a```**
 ```
 git shortlog --format='[%h] %s' v1.26.3..HEAD|git tag -s -F - v1.26.4
 ```
-As we don't have a good changelog anywhere, I like to keep a shortlog of the commits with each tag and with each release.
 1. Push the tag
 ```
 git push origin v1.26.4
 ```
-1. Create a github release from that tag.  Include the shortlog in the release message surrounded in backticks to preserve formatting.
-1. Finally, bump the version number:
+
+### Create a github release
+1. Go to https://github.com/ZoneMinder/ZoneMinder/releases/new
+1. In the 'Tag version' field, enter the tag created in the above step (e.g. v1.26.4)
+1. Give the release a title (Metallica songs and album names are best)
+1. Write a short message to describe the significant changes in this release.  Include the shortlog in the release message surrounded in backticks to preserve formatting.
+
+### Bump the version number in the wiki
 ```
 kjohnson@vps:~/ZoneMinder$ git status
 # On branch master
