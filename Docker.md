@@ -1,6 +1,6 @@
 ## Examples
 
-# Create a pristine test environment
+### Create a pristine test environment
 In this example, we will be spinning up a brand new container with the latest ZoneMinder code.
 At the end of the example, you'll be able to access the ZoneMinder container via the forwarded ports.
 
@@ -26,4 +26,26 @@ kjohnson@lxc01:~/$ sudo docker port $CID 22
 kjohnson@lxc01:~/$ sudo docker port $CID 80
 0.0.0.0:49156
 ```
+
+### Testing changes
+In this example we will use docker to build a new zoneminder 'image' for each change that we make, in order to test our code in a clean environment.
+
+We will clone a fork of the zoneminder repo, edit the dockerfile to point to our fork of the code on github, make changes, push them to our fork, and then build from the local dockerfile - against our fork of the zoneminder repo.
+
+1. Clone your fork of the ZoneMinder repo
+`git clone git@github.com:kylejohnson/ZoneMinder.git`
+
+2. Edit the Dockerfile to point to our fork
+`sed -i 's,ZoneMinder/ZoneMinder.git,kylejohnson/ZoneMinder.git,' Dockerfile`
+
+3. Make changes.  In this case I am testing different popup sizes for the flat skin.
+```
+git add web/skins/flat/js/skin.js
+git commit -m 'Fix popup sizes in flat skins.  Fixes #331'
+git push origin release-1.27
+```
+
+4. Build the local Dockerfile, which points to our fork.
+sudo docker build -t='kylejohnson/release-1.27-flat' .
+
     
