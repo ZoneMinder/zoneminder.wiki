@@ -48,4 +48,14 @@ git push origin release-1.27
 4. Build the local Dockerfile, which points to our fork.
 sudo docker build -t='kylejohnson/release-1.27-flat' .
 
+5. Run the built docker image
+`CID=$(sudo docker run -P -d -t kylejohnson/release-1.27-flat)`
+
+6. See which port it is listening on
+`
+sudo docker port $CID 80
+0.0.0.0:49158
+`
+
+7. Test your changes by connecting to that host on port 49158
     
