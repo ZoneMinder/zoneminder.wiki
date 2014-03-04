@@ -36,9 +36,30 @@ We will clone a fork of the zoneminder repo, edit the dockerfile to point to our
 `git clone git@github.com:kylejohnson/ZoneMinder.git`
 
 2. Edit the Dockerfile to point to our fork
-`sed -i 's,ZoneMinder/ZoneMinder.git,kylejohnson/ZoneMinder.git,' Dockerfile`
+```
+kjohnson@lxc01:~/ZoneMinder$ git diff Dockerfile
+diff --git a/Dockerfile b/Dockerfile
+index 32cab3e..2466dff 100644
+--- a/Dockerfile
++++ b/Dockerfile
+@@ -15,11 +15,14 @@ RUN apt-get upgrade -y
+ RUN apt-get install -y build-essential libmysqlclient-dev libssl-dev libbz2-dev libpcre3-dev libdbi-perl libarchive-zip-perl libdate-manip-perl libdevice-serialport-perl libmime-perl libpcre3 libwww-
+ 
+ # Grab the latest ZoneMinder code
+-RUN git clone https://github.com/ZoneMinder/ZoneMinder.git
++RUN git clone https://github.com/kylejohnson/ZoneMinder.git
+ 
+ # Change into the ZoneMinder directory
+ WORKDIR ZoneMinder
+ 
++# Check out the release-1.27 branch
++RUN git checkout release-1.27
++
+ # Setup the ZoneMinder build environment
+ RUN aclocal && autoheader && automake --force-missing --add-missing && autoconf
+```
 
-3. Make changes.  In this case I am testing different popup sizes for the flat skin.
+3. Make changes and push to your fork.  In this case I am testing different popup sizes for the flat skin.
 ```
 git add web/skins/flat/js/skin.js
 git commit -m 'Fix popup sizes in flat skins.  Fixes #331'
@@ -59,3 +80,4 @@ sudo docker port $CID 80
 
 7. Test your changes by connecting to that host on port 49158
     
+8. Looks good?  Create a pull request from your fork to master.
