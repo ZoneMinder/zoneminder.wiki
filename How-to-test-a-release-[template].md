@@ -1,6 +1,6 @@
 ### Instructions
 1. Create a new issue identifying the upcoming release.  
-1. Copy and paste the text below into into the issue.  It should automatically format into a list of check boxes
+1. Copy and paste the text below into the issue.  It should automatically format into a list of check boxes
 
 *--- Copy Below this Line ---*
 
