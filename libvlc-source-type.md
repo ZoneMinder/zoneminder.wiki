@@ -10,3 +10,4 @@ The libvlc source type was added in [pull request #277](https://github.com/ZoneM
 `libvlc-dev libvlc5 libvlccore-dev libvlccore5 vlc-data vlc`
 
 ### CentOS
+`vlc-devel vlc-core`
