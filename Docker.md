@@ -6,13 +6,13 @@ At the end of the example, you'll be able to access the ZoneMinder container via
 
 1.  Build the ZoneMinder image.  This may take a while.
 
-        sudo docker build -t='kylejohnson/release-1.27' github.com/ZoneMinder/ZoneMinder`
+        sudo docker build -t='kylejohnson/release-1.27' github.com/ZoneMinder/ZoneMinder
 
     The -t flag allows you to 'tag' your image. In this example, I am building a container for myself, for use with the 1.27 release.
 
 2. Run (start) the ZoneMinder container.
 
-        CID=$(sudo docker run -P -d -t kylejohnson/release-1.27)`
+        CID=$(sudo docker run -P -d -t kylejohnson/release-1.27)
 
     * The -P flag forwards any ports that are `EXPOSE`'d in the Dockerfile (80 and 22).
     * The -d flag detaches the container and runs it in the background.
