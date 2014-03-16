@@ -10,6 +10,11 @@
 \- [ ] Wiki – Add new documentation to Wiki for any new features<br>
 \- [ ] Local – Add new internal documentation for any new features<br>
 
+\### Build<br>
+Tested with the following build method:<br>
+\- [ ] AutoTools<br>
+\- [ ] CMake<br>
+
 \### Distro<br>
 These tests were performed on the following Linux distributions:<br>
 \- [ ] Ubuntu LTS<br>
