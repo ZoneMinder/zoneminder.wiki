@@ -81,3 +81,7 @@ These tests where performed using recent versions of the following browsers:<br>
 \- [ ] Upload – verify events are uploaded<br>
 \- [ ] eyeZm – verify this works<br>
 \- [ ] Cambozola – verify from Internet Explorer<br>
+
+
+\### API
+\- [ ] Verify that you can query monitors and events
