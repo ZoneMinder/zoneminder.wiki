@@ -83,5 +83,5 @@ These tests where performed using recent versions of the following browsers:<br>
 \- [ ] Cambozola – verify from Internet Explorer<br>
 
 
-\### API
+\### API<br>
 \- [ ] Verify that you can query monitors and events
