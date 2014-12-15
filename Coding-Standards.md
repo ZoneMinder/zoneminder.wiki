@@ -9,15 +9,15 @@ Braces/Code blocks:
 Conditional structures, loops etc, will place the trailing brace on the same line as the conditional, unless the conditional is really complex and the use of alternate spacing helps the readability.
 
 eg: 
-if ( blah ) {
-...
-}
+    if ( blah ) {
+    ...
+    }
 
 instead of 
-if ( blah ) 
-{
-...
-}
+    if ( blah ) 
+    {
+    ...
+    }
 
 PHP Short Tags: 
 
