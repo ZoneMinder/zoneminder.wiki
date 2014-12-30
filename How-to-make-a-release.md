@@ -45,3 +45,11 @@ kjohnson@vps:~/ZoneMinder$ git add version.txt
 kjohnson@vps:~/ZoneMinder$ git commit -m 'Bumped version number to 1.26.4'
 kjohnson@vps:~/ZoneMinder$ git push origin gh-pages
 ```
+
+### Update zoneminder.com
+```
+
+### Post an update to https://www.facebook.com/zoneminder
+```
+
+### Post an update to the twitter feed
