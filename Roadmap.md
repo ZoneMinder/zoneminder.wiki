@@ -6,9 +6,9 @@ At the same time, we should focus on specific issues for specific releases, so t
 
 Open for comments
 
-Finish up RTSP additional fixes
-Build and Test
-Verify we have "cherry picked" the desired commits from master
+-Finish up RTSP additional fixes
+-Build and Test
+-Verify we have "cherry picked" the desired commits from master
 
 ## 1.28.2
 
