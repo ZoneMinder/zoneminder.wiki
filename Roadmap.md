@@ -1,9 +1,30 @@
-1. Create a ZM2 branch from Phil's ZM2 branch - in progress (Kyle)
-2. Troubleshoot RTSP related camera issues
-3. Continue to develop video container storage
-4. Webpage & Forum improvements (break out into more specific tasks)
-5. Coordinate certain roadmap items with Phil (start by identifying which items)
-6. Test mysql2PDO branch
-7. Merge Isaac's multi-server stuff
-8. Build and import camera database
-9. Make decision regarding bitcoin
+We need to focus on getting our house in order before we consider larger, newer features.
+
+At the same time, we should focus on specific issues for specific releases, so that we can release more often.
+
+## 1.28.1
+
+Open for comments
+
+## 1.28.2
+
+Proper `zms` MPEG streaming.
+
+Requirement:  Able to reliably stream existing events, and live streams, as `mode=mpeg&format=webm` and `mode=mpeg&format=mp4`
+
+'Reliably' should be defined:  For existing events, they should play from start to finish, and allow pausing and jumping.  For live streams, a certain amount of time should be specified - say, 5 minutes, for now.  We can then do a page reload, in order to work around any memory leaks in `zms`.
+
+## 1.28.3
+
+`zms` bug and memory leak fixes.
+
+Goal: Play live streams, via zms, in `mode=mpeg&format=webm` and `mode=mpeg&format=mp4`, indefinitely.
+
+## 1.28.?
+
+???
+
+## 1.29
+
+ * Release Candidate of the new bootstrap skin
+ * ???
