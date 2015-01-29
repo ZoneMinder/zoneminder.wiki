@@ -8,9 +8,9 @@ Open for comments:
 
 Finish up RTSP additional fixes
 
-Build and Test
-
 Verify we have "cherry picked" the desired commits from master
+
+Build and Test
 
 ## 1.28.2
 
