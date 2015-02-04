@@ -5,6 +5,11 @@ Run the following commands:
     apt-get install git devscripts autoconf automake debhelper dpatch libphp-serialization-perl libgnutls-dev libmysqlclient-dev libdbd-mysql-perl libdate-manip-perl libwww-perl libjpeg8-dev libpcre3-dev libavcodec-dev libavformat-dev libswscale-dev libavutil-dev libv4l-dev libbz2-dev libtool libsys-mmap-perl ffmpeg libnetpbm10-dev libavdevice-dev libdevice-serialport-perl libpcre3 libarchive-zip-perl libmime-lite-perl libjpeg8 dh-autoreconf
     apt-get install apache2 libapache2-mod-php5 php5 php5-mysql libphp-serialization-perl libdate-manip-perl libmime-lite-perl libmime-lite-perl mysql-client libwww-perl libarchive-tar-perl libarchive-zip-perl libdevice-serialport-perl libpcre3 libav-tools libmodule-load-perl libsys-mmap-perl libjson-any-perl netpbm libavdevice53 libjpeg8 zip libnet-sftp-foreign-perl libio-pty-perl libexpect-perl
 
+For Ubuntu < 14.04 do
+    apt-get install ffmpeg
+For Ubuntu >= 14.04 do
+    apt-get install libav-tools
+
     git clone git@github.com:ZoneMinder/ZoneMinder.git
     cd ZoneMinder
     ln -sf distros/ubuntu1204 debian
