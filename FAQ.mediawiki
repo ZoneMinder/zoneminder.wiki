@@ -248,24 +248,28 @@ In main console, go to '''Options->Users'''.
 * You may also consider to use the web server security, for example, htaccess files under Apache scope; You may even use this as an additional/redundant security on top of Zoneminders built-in security features;
 
 === Why does ZM stop recording once I have 32000 events for my monitor? ===
-This is a limitation of the ext3 filesystem that most Linux distributions use. One directory cannot hold more than 32k approx  files.
+Storing more than 32k files in a single folder is a limitation of some filesystems. To avoid this, enable USE_DEEP_STORAGE under Options.
 
-Version of ZM from 1.23.0 onwards allow you to have a deeper filesystem with fewer files per individual directory. As well as not being susceptible to the 32k limit this is also somewhat  faster. However it is relatively and although few issues have been reported thus far it should be considered in beta for now. Also, it is currently not possible to migrate saved events between the different storage formats so is only suitable for new installations or if you do not mind losing saved events.
+USE_DEEP_STORAGE is now the default for new ZoneMinder systems so this limitation should only apply to users upgrading from a previous version of ZoneMinder.
 
-So if you do not want to use the deeper filesystem option
-(Options->Paths->ZM_USE_DEEP_STORAGE), for now you have to reduce the
-number of events or store your images (e.g. /var/lib/zoneminder) on a
-partition that uses a different filesystem such as ext4 or reiserfs.
+Versions of ZM from 1.23.0 onwards allow you to have a deeper filesystem with fewer files per individual directory. As well as not being susceptible to the 32k limit, this is also somewhat faster. 
 
-You can read about the lack of a limit in the number of
-sub-directories in the ext4 filesystem at:
+If you have upgraded from a previous version of ZoneMinder and this option is not already enabled, it is very important to follow the steps below to enable it on an existing system. Failure to properly follow these steps WILL RESULT IN LOSS OF YOUR DATA!
+
+# Stop ZoneMinder
+# Backup your event data and the dB if you have the available storage
+# Enable USE_DEEP_STORAGE under Options.
+# From the command line, run "sudo zmupdate.pl --migrate-events"
+# Monitor the output for any events that fail to convert.
+# After the conversion completes, you can restart ZoneMinder
+
+Note that you can re-run the migrate-events command if any error messages scroll off the screen.
+
+You can read about the lack of a limit in the number of sub-directories in the ext4 filesystem at:
   http://kernelnewbies.org/Ext4
 and see what tools may assist in your use of this filesystem in:
   http://ext4.wiki.kernel.org/index.php/Ext4_Howto
-Note that while GParted 0.5.2 recognizes ext4 partitions, at least in
-some circumstances it does not succeed in formatting a partition for
-the ext4 filesystem.  Also, if you search for ext3 or reiserfs on the
-forums you will find various threads on this issue with guidance on
+If you search for ext3 or reiserfs on the forums you will find various threads on this issue with guidance on
 how to convert.
 
 == Managing system load ''(with IP Cameras in mind)'' ==
