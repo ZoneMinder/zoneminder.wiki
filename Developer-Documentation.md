@@ -1,0 +1,1 @@
+Initially the developer documentation area should contain coding standards and general design documentation.
