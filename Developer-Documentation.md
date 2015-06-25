@@ -1,5 +1,7 @@
 Initially the developer documentation area should contain coding standards and general design documentation.
 
+Please note that this is just a start, and do not take what you read here as gospel.
+
 ## Remote Camera API structure
 Implementations of a remote camera should follow these guidelines in order to exhibit the correct behaviour.
 The following pseudo-code outlines how zmc works.
