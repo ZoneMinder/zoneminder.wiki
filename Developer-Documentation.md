@@ -1,8 +1,9 @@
 Initially the developer documentation area should contain coding standards and general design documentation.
 
-# Remote Camera API structure
+## Remote Camera API structure
 Implementations of a remote camera should follow these guidelines in order to exhibit the correct behaviour.
 The following pseudo-code outlines how zmc works.
+
     PrimeCapture()
     while ( true ) {
        // PreCapture does connect, so loop until successful connection
@@ -16,21 +17,21 @@ The following pseudo-code outlines how zmc works.
     }
 
 
-##PrimeCapture
+###PrimeCapture
 
 This function should not connect to the camera, it should only setup whatever initial state is required.
 
-##PreCapture
+###PreCapture
 
 This function should handle connection.  A successful return means that the camera is ready to do a capture.
 
-##Capture
+###Capture
 
 This function does the capture. 
 Return values:
-<0 Failure, please reset and re-connect
-0 success
-1 failed but just retry.
+><0 Failure, please reset and re-connect
+>0 success
+>1 failed but just retry.
 
-##PostCapture
+###PostCapture
 Do whatever needs to be done before the next capture attempt.
