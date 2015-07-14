@@ -1,4 +1,15 @@
 Where to get binary packages for various systems:
+# Debian:
+
+Isaac Connor maintains an apt repo for Debian.  These should work for i386,amd64 and armhf (raspberry pi) .Use the following line in your /etc/apt/sources.list
+
+## wheezy
+
+deb http://zmrepo.zoneminder.com/debian wheezy/
+
+## jessie
+
+deb http://zmrepo.zoneminder.com/debian jessie/
 
 # Ubuntu: 
 
