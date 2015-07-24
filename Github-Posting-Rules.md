@@ -12,7 +12,8 @@ All other questions and comments should be directed to the ZoneMinder user forum
 ## REQUIRED INFORMATION
 - The exact version of ZoneMinder you are using.
 - We MUST know if you are running a development snapshot and how recent it is.
-- Your Linux Distribution and how you installed ZoneMinder. From source? zmrepo? ppa? third party?
+- The *NIX Distribution you are using and its version.
+- How you installed ZoneMinder. From source? zmrepo? ppa? third party?
 - If the issue concerns a camera, provide the following:
     - Camera Make and Model
     - Camera framerate and resolution
