@@ -26,3 +26,4 @@ It is often necessary to provide information from the ZoneMinder log files. Plea
 - Don't format it in any way. We are not going for style.
 - Please do not cherry pick what you believe to be the only relevant information. It is often helpful to know what is going on before and just after a particular error occurs.
 - More is better. Create a Gist or pastebin if necessary and link to that.
+- Camera RTSP issues are a real pain. We need a Level 5 debug session that shows the entire RTSP handshake, beginning with OPTIONS and ending with TEARDOWN (or the error if it did not make it that far). See the [RTSP Wiki](https://en.wikipedia.org/wiki/Real_Time_Streaming_Protocol) for more details.
