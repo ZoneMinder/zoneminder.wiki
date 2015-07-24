@@ -1,0 +1,19 @@
+# UNDER CONSTRUCTION
+
+## ISSUE CRITERIA
+The ZoneMinder github forum is intended for the following two purposes:
+- Bug Reports 
+- *Serious Feature Requests
+
+* Serious feature requests are defined to be those where the author is prepared to submit a pull request in a timely manner, or the author creates a bounty for the proposed feature to encourage someone else to do the work. If in doubt, join us on the ZoneMinder IRC channel and ask us.
+
+All other questions and comments should be directed to the ZoneMinder user forum or the ZoneMinder IRC channel. Issues that do not fit this criteria will be closed.
+
+## REQUIRED INFORMATION
+- The exact version of ZoneMinder you are using.
+- We MUST know if you are running a development snapshot and how recent it is.
+- Your Linux Distribution and how you installed ZoneMinder. From source? zmrepo? ppa? third party?
+- If the issue concerns a camera, provide the following:
+    - Camera Make and Model
+    - Camera framerate and resolution
+    - ZoneMinder Source Type
