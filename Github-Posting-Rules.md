@@ -1,5 +1,3 @@
-# UNDER CONSTRUCTION
-
 ## ISSUE CRITERIA
 The ZoneMinder github forum is intended for the following two purposes:
 - Bug Reports 
