@@ -19,3 +19,10 @@ Issues that do not fit this criteria will be closed.
     - Camera Make and Model
     - Camera framerate and resolution
     - ZoneMinder Source Type
+
+## PROVIDING LOGFILE INFORMATION
+It is often necessary to provide information from the ZoneMinder log files. Please follow these rules when providing this information:
+- Copy and paste the whole line, including the time and the component, without deleting any information. 
+- Don't format it in any way. We are not going for style.
+- Please do not cherry pick what you believe to be the only relevant information. It is often helpful to know what is going on before and just after a particular error occurs.
+- More is better. Create a Gist or pastebin if necessary and link to that.
