@@ -11,6 +11,16 @@ deb http://zmrepo.zoneminder.com/debian wheezy/
 
 deb http://zmrepo.zoneminder.com/debian jessie/
 
+There is also a repo for dev snapshots of the master branch. Use one of these:
+
+## wheezy
+
+deb http://zmrepo.zoneminder.com/debian-master wheezy/
+
+## jessie
+
+deb http://zmrepo.zoneminder.com/debian-master jessie/
+
 # Ubuntu: 
 
 Isaac Connor maintains two PPA's for Ubuntu as follows:
