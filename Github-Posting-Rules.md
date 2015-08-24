@@ -1,3 +1,13 @@
+## BACKGROUND
+There are three places where the development team communicates with the community:
+- The ZoneMinder github forum at https://github.com/ZoneMinder/ZoneMinder
+- The ZoneMinder IRC channel - irc.freenode.net #zoneminder
+- The ZoneMinder user forum at http://www.zoneminder.com/forums/
+
+In order to maintain an accurate list of issues, which can be reasonably resolved by the development team, we are restricting our github forum to the criteria listed below. Our github forum is managed similar to Ubuntu's bugs.launchpad or Redhat's bugzilla. Be prepared to include a detailed report of your system, any relevant log files, and steps to reproduce the issue.
+
+There are no such restrictions on our user forum or our irc channel.  Feel free to have general discussions in these areas.
+
 ## ISSUE CRITERIA
 The ZoneMinder github forum is intended for the following two purposes:
 - Bug Reports 
