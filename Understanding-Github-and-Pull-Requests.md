@@ -8,7 +8,7 @@ The following instructions attempt to simplify the learning curve in order to ge
 1. From the web portal, fork the ZoneMinder project by clicking the fork button at the top-right of the page.
     * See the official Github documentation for forking a repo [here.](https://help.github.com/articles/fork-a-repo/)
     * Think of this merely as cloud-based storage to hold your work, which will be done from your local drive. 
-    * Do not worry about keeping your fork "in-sync". That will not be necessary.
+    * Do not worry about keeping your remote fork "in-sync". That will not be necessary.
 1. Clone your fork to your local disk.
     * See the official Github documentation for forking a repo [here.](https://help.github.com/articles/fork-a-repo/)
     * Execute the following from the command line: `git clone https://github.com/YOUR-USERNAME/ZoneMinder.git`
