@@ -12,7 +12,7 @@ The following instructions attempt to simplify the learning curve required to ge
 1. Clone your remote fork to your local disk.
     * See the official Github documentation for forking a repo [here.](https://help.github.com/articles/fork-a-repo/)
     * Execute the following from the command line: `git clone https://github.com/YOUR-USERNAME/ZoneMinder.git`
-    * This will map your remote repository on Github to the name "origin". Remember that.
+    * This will map your fork on Github to the name "origin". Remember that.
 1. Change into the newly created ZoneMinder folder and create a second mapping that points to the official ZoneMinder remote repository.
     * Execute the following from the command line: `git remote add upstream https://github.com/ZoneMinder/ZoneMinder.git`
     * This will map the official ZoneMinder repository on Github to the name "upstream". Remember that.
@@ -91,5 +91,5 @@ git push origin my_new_branch
 1. Do not worry about breaking the project with your pull request. You literally don't have permission to do that directly, and it is up to the development team to properly review your work before merging.
 1. If you receive unexpected results, that is often due to not performing a critical task, or performing that task incorrectly, at the beginning of the process.
 1. Follow these steps exactly. Do not skip any steps. There is a lot of Github documentation out there, which may describe something a little different. Do not be distracted by that.
-1. Because all the real work is being done on the local drive, we don't care if our own remote repository is in-sync with the ZoneMinder project or not.
+1. Because all the real work is being done on the local drive, we don't care if your fork on the Github site is in-sync with the ZoneMinder project or not.
 1. For the sake of what is described here, don't ever work out of your master branch, local or remote.
