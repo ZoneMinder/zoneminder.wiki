@@ -1,6 +1,6 @@
 Github is a very powerful and flexible collaboration tool that can seem non-intuitive for those just starting out. For those willing to volunteer their time working on the ZoneMinder project, knowing how to use Github is an absolute requirement. With a little time and practice, you may find yourself wondering how you ever survived without it!
 
-The following instructions attempt to simplify the learning curve in order to generate a clean pull request. These steps apply to modifications of the ZoneMinder project which are relatively small to moderate in scope and do not take a lot of time to complete.
+The following instructions attempt to simplify the learning curve in order to generate a clean pull request. These steps apply to modifications of the ZoneMinder project, which are relatively small to moderate in scope and do not take a lot of time to complete.
 
 ## Your very first Pull Request
 
