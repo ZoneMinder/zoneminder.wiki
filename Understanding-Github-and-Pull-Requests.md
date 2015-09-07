@@ -90,6 +90,6 @@ git push origin my_new_branch
 
 1. Do not worry about breaking the project with your pull request. You literally don't have permission to do that directly, and it is up to the development team to properly review your work before merging.
 1. If you receive unexpected results, that is often due to not performing a critical task, or performing that task incorrectly, at the beginning of the process.
-1. Follow these steps exactly. There is a lot of Github documentation out there. Do not be distracted by documentation that describes something different.
+1. Follow these steps exactly. Do not skip any steps. There is a lot of Github documentation out there, which may describe something a little different. Do not be distracted by that.
 1. Because all the real work is being done on the local drive, we don't care if our own remote repository is in-sync with the ZoneMinder project or not.
 1. For the sake of what is described here, don't ever work out of your master branch, local or remote.
