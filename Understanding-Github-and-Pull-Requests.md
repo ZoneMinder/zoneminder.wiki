@@ -56,7 +56,7 @@ git push origin my_new_branch
 
 1. From the command line, navigate to the ZoneMinder repository on your local disk
 1. Verify you are in the master branch: `git checkout master`
-1. Make sure your local master branch is up to date with the master branch in the **ZoneMinder** repository (**not** your remote repository): `git pull upstream master`
+1. Make sure your local master branch is up to date with the master branch in the **ZoneMinder** repository (**not** your own remote repository): `git pull upstream master`
    * This is the critical step that many overlook. Not getting this right, will cause problems later on.
 1. Create a new branch to perform your work: `git checkout -b my_new_branch`
     * Never work from the master branch
