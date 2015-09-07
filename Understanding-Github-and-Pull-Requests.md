@@ -9,7 +9,7 @@ The following instructions attempt to simplify the learning curve in order to ge
     * See the official Github documentation for forking a repo [here.](https://help.github.com/articles/fork-a-repo/)
     * Think of this merely as cloud-based storage to hold your work, which will be done from your local drive. 
     * Do not worry about keeping your remote fork "in-sync". That will not be necessary.
-1. Clone your fork to your local disk.
+1. Clone your remote fork to your local disk.
     * See the official Github documentation for forking a repo [here.](https://help.github.com/articles/fork-a-repo/)
     * Execute the following from the command line: `git clone https://github.com/YOUR-USERNAME/ZoneMinder.git`
     * This will map your remote repository on Github to the name "origin". Remember that.
