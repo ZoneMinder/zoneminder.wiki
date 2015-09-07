@@ -29,7 +29,7 @@ The following instructions attempt to simplify the learning curve in order to ge
 1. Commit changes using a series of these commands:
     * `git add [names of modified files]` or `git add .`
     * `git commit`
-    * Pay attention to which files are part of each commit. Sometimes unexpected files can sneak in, especially after using `git add .`.
+    * Pay attention to which files are part of each commit. Sometimes unexpected files can sneak in, especially if you used wildcards with your `git add` commands.
 1. When finished, push your changes to **your** fork on Github: `git push origin my_new_branch`
 1. Navigate to the Github web site. If you are already there, you may need to refresh your browser.
    * You are looking for a message from Github, acknowledging you just pushed a new branch to your fork and asking if you want to perform a Compare.
@@ -66,7 +66,7 @@ git push origin my_new_branch
 1. Commit changes using a series of these commands:
     * `git add [names of modified files]` or `git add .`
     * `git commit`
-    * Pay attention to which files are part of each commit. Sometimes unexpected files can sneak in, especially after using `git add .`.
+    * Pay attention to which files are part of each commit. Sometimes unexpected files can sneak in, especially if you used wildcards with your `git add` commands.
 1. When finished, push your changes to **your** fork on Github: `git push origin my_new_branch`
 1. Navigate to the Github web site. If you are already there, you may need to refresh your browser.
    * You are looking for a message from Github, acknowledging you just pushed a new branch to your fork and asking if you want to perform a Compare.
