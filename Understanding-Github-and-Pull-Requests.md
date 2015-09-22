@@ -88,9 +88,8 @@ git push origin my_new_branch
 
 ## IMPORTANT NOTES
 
-1. Never work out of your own master branch. This can cause problems which won't be obvious until later on in the process. Create a new branch each time you begin a new potential pull request.
 1. Do not worry about breaking the project with your pull request. You literally don't have permission to do that directly, and it is up to the development team to properly review your work before merging.
 1. If you receive unexpected results, that is often due to not performing a critical task, or performing that task incorrectly, at the beginning of the process.
 1. Follow these steps exactly. Do not skip any steps. There is a lot of other Github documentation out there, which may describe something a little different. Do not be distracted by that.
 1. Because all the real work is being done on the local drive, we don't care if your fork on the Github site is in-sync with the ZoneMinder project or not.
-1. For the sake of what is described here, don't ever work out of your master branch, local or remote.
+1. For the sake of what is described here, don't ever work out of your own master branch, local or remote. Working from your own master branch can cause problems later on in the process.
