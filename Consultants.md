@@ -1,0 +1,15 @@
+Although ZoneMinder is a free software, there are consultants who offer paid (commercial) support.
+Please note that some consultants contribute their skills and/or donate a portion of their income to ZoneMinder.
+
+The list is provided as is, without any guarantee or endorsement by the ZoneMinder project.
+Entries are the sole responsibility of the corresponding consultant.
+
+Countries in which there is a listed ZoneMinder consultant:
+
+ * [Australia](#australia)
+
+---
+
+### Australia
+
+
