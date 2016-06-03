@@ -7,9 +7,14 @@ Entries are the sole responsibility of the corresponding consultant.
 Countries in which there is a listed ZoneMinder consultant:
 
  * [Australia](#australia)
+ * [Canada](#canada)
 
 ---
 
 ### Australia
 
 
+### Canada
+ ConnorTechnology
+    Located: Toronto
+    Contact: [iconnor@connortechnology.com](mailto:iconnor@connortechnology.com)
