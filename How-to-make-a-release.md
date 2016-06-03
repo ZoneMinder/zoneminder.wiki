@@ -6,11 +6,10 @@ This document will details the steps required to be taken in order for a new rel
 
 ### Update version files
 1. git pull
-1. Update /configure.ac
 1. Update /version
 1. Update /CMakeLists.txt
 1. Update /distros/debian/changelog
-1. Update /distros/ubuntu1204/changelog
+1. Update /distros/ubuntu1604/changelog
 1. git add .
 1. git commit -m 'Bumping to version $version'
 1. git push origin master
