@@ -15,6 +15,6 @@ Countries in which there is a listed ZoneMinder consultant:
 
 
 ### Canada
- ConnorTechnology
-    Located: Toronto
-    Contact: [iconnor@connortechnology.com](mailto:iconnor@connortechnology.com)
+ ## ConnorTechnology
+    * Located: Toronto
+    * Contact: [iconnor@connortechnology.com](mailto:iconnor@connortechnology.com)
