@@ -14,7 +14,7 @@ Countries in which there is a listed ZoneMinder consultant:
 
 #### [Libre Solutions Pty Ltd](http://raid6.com.au/)
 
-__Location__: Sydney  NSW 2232  Australia  
+__Location__: Sydney, NSW 2232, Australia  
 __Phone__: +61-2-8517-2526  
 __Email__: admin@raid6.com.au  
 
