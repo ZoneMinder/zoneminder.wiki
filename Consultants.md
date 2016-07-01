@@ -21,8 +21,7 @@ __Email__: admin@raid6.com.au
 ---
 ### Canada
 
-#### ConnorTechnology
+#### [ConnorTechnology](http://www.connortechnology.com)
 
-   * Located: Toronto
-   * Website: [www.connortechnology.com](http://www.connortechnology.com)
-   * Contact: [iconnor@connortechnology.com](mailto:iconnor@connortechnology.com)
+__Location__: Toronto  
+__Email__: iconnor@connortechnology.com  
