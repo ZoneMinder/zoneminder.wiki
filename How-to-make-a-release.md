@@ -37,7 +37,7 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 ### Create a new tag
 1. To create a new Release Candidate:  
 ```   git tag -a va.bb.c-rcX```
-1. To create a new Release:
+1. To create a new Release:  
 ```   git tag -a va.bb.c```
 1. Make sure and set the "-a" annotate flag or Steve will bug you
 1. If the tag already exists, use the "-f" flag to force the update
