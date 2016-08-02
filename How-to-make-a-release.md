@@ -15,20 +15,13 @@ This document details the steps required to be taken in order for a new release 
 1. git commit -m "Bump version to x.xx.x"
 1. git push upstream master
 1. git checkout -b release-x.xx.x
+1. RELEASE: git tag -a vX.XX.X RELEASE CANDIDATE: git tag -a vX.XX.X-rcX
 1. git push upstream release-x.xx.x
 
-### Tag your release.
-1. Create the tag
-**If you're not using GPG, replace ```-s``` with ```-a```**
-```
-git shortlog --format='[%h] %s' v1.26.3..HEAD|git tag -s -F - v1.26.4
-```
-1. Push the tag
-```
-git push origin v1.26.4
-```
+### Generate the Release Notes
+1. githubchangeloggenerator here
 
-### Create a github release
+### Create the Release on the github site
 1. Go to https://github.com/ZoneMinder/ZoneMinder/releases/new
 1. In the 'Tag version' field, enter the tag created in the above step (e.g. v1.26.4)
 1. Give the release a title (Metallica songs and album names are best)
