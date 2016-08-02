@@ -13,14 +13,32 @@ This document details the steps required to be taken in order for a new release 
 1. Review existing forums topics and consider archiving the oldest version
 
 ### Create a local release branch
-1. git checkout master
-1. git pull upstream master
+1. Make sure you are in the master branch
+```
+   git checkout master
+```
+1. Make sure your local master branch is up to date
+```
+   git pull upstream master
+```
 1. Bump the file "version" in the root project folder to x.xx.x
-1. git add .
-1. git commit -m "Bump version to x.xx.x"
-1. git push upstream master
-1. git checkout -b release-x.xx.x
-1. Create a tag before pushing upstream
+```
+   vi version
+```
+1. Commit changes
+```
+   git add .
+   git commit -m "Bump version to x.xx.x"
+```
+1. Update the master branch with the new version
+```
+   git push upstream master
+```
+1. Create a new release branch
+```
+   git checkout -b release-x.xx.x
+```
+1. Create a tag **before** pushing upstream
 
 ### Create a new tag
 1. Use this command for release candidates: git tag -a vX.XX.X-rcX
