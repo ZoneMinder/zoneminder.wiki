@@ -6,7 +6,7 @@ This document details the steps required to be taken in order for a new release 
 ### Release Naming Conventions
 The ZoneMinder project uses the following triple dotted notation for release names:
 
-1. a.bb.c where "a" is the major release, "bb" is the minor release, and "c" is the micro release. **Important:** Releases must always have a micro release value. Do not neglect this.
+1. _a_._bb_._c_ where "a" is the major release, "bb" is the minor release, and "c" is the micro release. **Important:** Releases must always have a micro release value. Do not neglect this.
 1. Release candidates shall append the suffix "-rcX" where "X" is the next available integer, starting with 1.
 
 ### Prerequisites
@@ -15,7 +15,7 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 1. The ZoneMinder github project is already on your local drive and "upstream" points to the main repository.
 
 ### User Forum
-1. Create a new forum topic titled "ZoneMinder a.bb.c"
+1. Create a new forum topic titled "ZoneMinder _a_._bb_._c_"
 1. Review existing forums topics and consider archiving the oldest
 
 ### Create a local release branch
@@ -23,15 +23,15 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 ```   git checkout master```
 1. Make sure your local master branch is up to date  
 ```   git pull upstream master```
-1. Bump the file "version" in the root project folder to x.xx.x  
+1. Bump the file "version" in the root project folder to _a_._bb_._c_  
 ```   vi version```
 1. Commit changes  
 ```   git add .
-   git commit -m "Bump version to x.xx.x"```
+   git commit -m "Bump version to _a_._bb_._c_"```
 1. Update the master branch with the new version  
 ```   git push upstream master```
 1. Create a new release branch  
-```   git checkout -b release-x.xx.x```
+```   git checkout -b release-_a_._bb_._c_```
 1. Create a tag **before** pushing upstream  
 
 ### Create a new tag
