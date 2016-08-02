@@ -8,6 +8,11 @@ This document details the steps required to be taken in order for a new release 
 1. Generate your own github token https://github.com/settings/tokens/new
 1. The ZoneMinder github project is already on your local drive and "upstream" points to the main repository.
 
+### Release Naming Conventions
+The ZoneMinder project uses the following triple dotted notation for release names:
+1. a.bb.c where "a" is the major release, "bb" is the minor release, and "c" is the micro release.
+1. Release candidates shall append the suffix "-rcX" where "X" is the next available integer, starting with 1.
+
 ### User Forum
 1. Create a new forum topic titled "ZoneMinder x.xx.x"
 1. Review existing forums topics and consider archiving the oldest version
