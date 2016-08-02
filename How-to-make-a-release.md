@@ -23,22 +23,22 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 ```   git checkout master```
 1. Make sure your local master branch is up to date  
 ```   git pull upstream master```
-1. Bump the file "version" in the root project folder to _a_._bb_._c_  
+1. Bump the file "version" in the root project folder to a.bb.c  
 ```   vi version```
 1. Commit changes  
 ```   git add .
-   git commit -m "Bump version to _a_._bb_._c_"```
+   git commit -m "Bump version to a.bb.c"```
 1. Update the master branch with the new version  
 ```   git push upstream master```
 1. Create a new release branch  
-```   git checkout -b release-_a_._bb_._c_```
+```   git checkout -b release-a.bb.c```
 1. Create a tag **before** pushing upstream  
 
 ### Create a new tag
 1. To create a new Release Candidate:  
-```   git tag -a v_a_._bb_._c_-rc_X_```
+```   git tag -a va.bb.c-rcX```
 1. To create a new Release:
-```   git tag -a v_a_._bb_._c_```
+```   git tag -a va.bb.c```
 1. Make sure and set the "-a" annotate flag or Steve will bug you
 1. If the tag already exists, use the "-f" flag to force the update
 1. git push upstream release-x.xx.x
