@@ -41,7 +41,8 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 ```   git tag -a va.bb.c```
 1. Make sure and set the "-a" annotate flag or Steve will bug you
 1. If the tag already exists, use the "-f" flag to force the update
-1. git push upstream release-x.xx.x
+1. Push the new branch with tag upstream  
+```   git push upstream release-a.bb.c```
 
 ### Generate the Release Notes
 1. Clone the github-changelog-generator project
