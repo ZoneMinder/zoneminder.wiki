@@ -58,7 +58,7 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 1. Chose a release title based on a Metallica theme. Verify the title has not already been used.
 1. Write a short message to describe the significant changes in this release.  
 1. Copy the contents of CHANGELOG.md from the changelog generator and paste it into the github release
-1. Create ZoneMinder-_a_._bb_._c_.tar.gz. The name is case sensitive and it is very important to exclude the hidden .git folder. The contents in the tarball must all be under a folder with the same name as the tarball! Every rpm packager will curse your name if you get this wrong. The tar command looks like this:  
+1. Create ZoneMinder-_a_._bb_._c_.tar.gz. The name is case sensitive and it is very important to exclude the hidden .git folder. The contents in the tarball must all be under a folder with the same name as the tarball! Rpm packagers will curse your name if you get this wrong. The tar command looks like this:  
 ```tar -cvzf ZoneMinder-a.bb.c.tar.gz ZoneMinder-a.bb.c/*```
 
 ### Follow-Up Tasks
