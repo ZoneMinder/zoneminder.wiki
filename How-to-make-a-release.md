@@ -52,13 +52,14 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 1. Run the generator with the following command  
 ```   github_changelog_generator -o ../CHANGELOG.md -t <your github token> --no-issues --future-release a.bb.c --release-branch master ZoneMinder/ZoneMinder```
 
-### Create the Release on the github site
+### Create a new Release on the github site
 1. Go to https://github.com/ZoneMinder/ZoneMinder/releases/new
 1. In the 'Tag version' field, enter the tag created in the above step (e.g. v1.26.4)
 1. Chose a release title based on a Metallica theme. Verify the title has not already been used.
 1. Write a short message to describe the significant changes in this release.  
 1. Copy the contents of CHANGELOG.md from the changelog generator and paste it into the github release
-1. Create ZoneMinder-_a_._bb_._c_.tar.gz. The contents in the tarball must all be under a folder with the same name as the tarball! Every rpm packager will curse your name if you get this wrong.
+1. Create ZoneMinder-_a_._bb_._c_.tar.gz. It is very important to exclude the hidden .git folder. The contents in the tarball must all be under a folder with the same name as the tarball! Every rpm packager will curse your name if you get this wrong. The tar command looks like this:
+```tar -cvzf ZoneMinder-a.bb.c.tar.gz ZoneMinder-a.bb.c/*```
 
 ### Follow-Up Tasks
 1. Get Kyle to bump the version at http://update.zoneminder.com/version.txt
