@@ -55,8 +55,10 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 ### Create the Release on the github site
 1. Go to https://github.com/ZoneMinder/ZoneMinder/releases/new
 1. In the 'Tag version' field, enter the tag created in the above step (e.g. v1.26.4)
-1. Give the release a title (Metallica songs and album names are best)
-1. Write a short message to describe the significant changes in this release.  Include the shortlog in the release message surrounded in backticks to preserve formatting.
+1. Chose a release title based on a Metallica theme. Verify the title has not already been used.
+1. Write a short message to describe the significant changes in this release.  
+1. Copy the contents of CHANGELOG.md from the changelog generator and paste it into the github release
+1. Create ZoneMinder-_a_._bb_._c_.tar.gz. The contents in the tarball must all be under a folder with the same name as the tarball! Every rpm packager will curse your name if you get this wrong.
 
 ### Follow-Up Tasks
 1. Get Kyle to bump the version at http://update.zoneminder.com/version.txt
