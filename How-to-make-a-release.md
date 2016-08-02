@@ -73,8 +73,7 @@ kjohnson@vps:~/ZoneMinder$ git push origin gh-pages
 ```
 
 ### Follow-Up Tasks
-```
-1. Bump the version at update.zoneminder.com/version.txt
-1. Make an announcement on Facebook
-1. Make an announcement on Twitter
+1. Get Kyle to bump the version at http://update.zoneminder.com/version.txt
+1. Make a Release announcement on Facebook
+1. Make a Release announcement on Twitter
 
