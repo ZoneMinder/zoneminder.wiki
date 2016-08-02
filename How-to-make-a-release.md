@@ -51,7 +51,7 @@ This document details the steps required to be taken in order for a new release 
 ### Generate the Release Notes
 1. Clone the github-changelog-generator project
 1. Change into the bin subfolder
-1. Run the gnerator
+1. Run the generator
 ```
    github_changelog_generator -o ../CHANGELOG.md -t <your github token> --no-issues --future-release x.xx.x --release-branch master ZoneMinder/ZoneMinder
 ```
