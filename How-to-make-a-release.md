@@ -5,15 +5,15 @@ This document details the steps required to be taken in order for a new release 
 1. Create a new forum topic titled "ZoneMinder x.xx.x"
 1. Review existing forums topics and consider archiving the oldest version
 
-### Update version files
-1. git pull
-1. Update /version
-1. Update /CMakeLists.txt
-1. Update /distros/debian/changelog
-1. Update /distros/ubuntu1604/changelog
+### Create a local release branch
+1. git checkout master
+1. git pull upstream master
+1. Bump the file "version" in the root project folder
 1. git add .
-1. git commit -m 'Bumping to version $version'
-1. git push origin master
+1. git commit -m "Bump version to x.xx.x"
+1. git push upstream master
+1. git checkout -b release-x.xx.x
+1. git push upstream release-x.xx.x
 
 ### Tag your release.
 1. Create the tag
