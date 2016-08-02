@@ -1,0 +1,10 @@
+## Overview
+This page represents the Metallica-themed releases used by the current and past releases of ZoneMinder. When creating a new release, please add that name to this list so we know which names have been taken.
+
+The Day that Never Comes 1.30.0
+Fade to Black 1.29.0
+Disposable Heroes 1.28.1
+Ride the Lightning 1.28.0
+Battery 1.27.0
+Master of Puppets 1.26.5
+Hit The Lights 1.26.4
