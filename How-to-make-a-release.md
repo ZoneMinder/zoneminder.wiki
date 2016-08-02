@@ -35,9 +35,10 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 1. Create a tag **before** pushing upstream  
 
 ### Create a new tag
-1. Use this command for release candidates: git tag -a vX.XX.X-rcX
-1. Use this command for final release: git tag -a vX.XX.X
-1. git push 
+1. To create a new Release Candidate:  
+```   git tag -a v_a_._bb_._c_-rc_X_```
+1. To create a new Release:
+```   git tag -a v_a_._bb_._c_```
 1. Make sure and set the "-a" annotate flag or Steve will bug you
 1. If the tag already exists, use the "-f" flag to force the update
 1. git push upstream release-x.xx.x
