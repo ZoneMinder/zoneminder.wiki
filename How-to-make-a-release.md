@@ -49,7 +49,12 @@ This document details the steps required to be taken in order for a new release 
 1. git push upstream release-x.xx.x
 
 ### Generate the Release Notes
-1. githubchangeloggenerator here
+1. Clone the github-changelog-generator project
+1. Change into the bin subfolder
+1. Run the gnerator
+```
+   github_changelog_generator -o ../CHANGELOG.md -t <your github token> --no-issues --future-release x.xx.x --release-branch master ZoneMinder/ZoneMinder
+```
 
 ### Create the Release on the github site
 1. Go to https://github.com/ZoneMinder/ZoneMinder/releases/new
