@@ -58,20 +58,6 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 1. Give the release a title (Metallica songs and album names are best)
 1. Write a short message to describe the significant changes in this release.  Include the shortlog in the release message surrounded in backticks to preserve formatting.
 
-### Bump the version number in the wiki
-```
-kjohnson@vps:~/ZoneMinder$ git status
-# On branch master
-nothing to commit (working directory clean)
-kjohnson@vps:~/ZoneMinder$ git pull
-kjohnson@vps:~/ZoneMinder$ git checkout gh-pages
-Switched to branch 'gh-pages'
-kjohnson@vps:~/ZoneMinder$ echo 1.26.4 > version.txt
-kjohnson@vps:~/ZoneMinder$ git add version.txt
-kjohnson@vps:~/ZoneMinder$ git commit -m 'Bumped version number to 1.26.4'
-kjohnson@vps:~/ZoneMinder$ git push origin gh-pages
-```
-
 ### Follow-Up Tasks
 1. Get Kyle to bump the version at http://update.zoneminder.com/version.txt
 1. Make a Release announcement on Facebook
