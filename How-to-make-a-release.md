@@ -1,6 +1,9 @@
 ## Overview
 This document details the steps required to be taken in order for a new release to be made.  Release versions always take the form x.xx.x. For example, 1.30.0.
 
+### User Forum
+1. Create a new forum topic titled "ZoneMinder x.xx.x"
+1. Review existing forums topics and consider archiving the oldest version
 
 ### Update version files
 1. git pull
