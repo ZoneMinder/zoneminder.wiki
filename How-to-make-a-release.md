@@ -1,8 +1,6 @@
 ## Overview
-This document will details the steps required to be taken in order for a new release to be made.  These examples assume you are releasing 1.26.4, with the previous version being 1.26.3.
+This document details the steps required to be taken in order for a new release to be made.  Release versions always take the form x.xx.x. For example, 1.30.0.
 
-
-## Make it so!
 
 ### Update version files
 1. git pull
@@ -45,10 +43,9 @@ kjohnson@vps:~/ZoneMinder$ git commit -m 'Bumped version number to 1.26.4'
 kjohnson@vps:~/ZoneMinder$ git push origin gh-pages
 ```
 
-### Update zoneminder.com
+### Follow-Up Tasks
 ```
+1. Bump the version at update.zoneminder.com/version.txt
+1. Make an announcement on Facebook
+1. Make an announcement on Twitter
 
-### Post an update to https://www.facebook.com/zoneminder
-```
-
-### Post an update to the twitter feed
