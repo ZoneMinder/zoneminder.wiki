@@ -10,6 +10,7 @@ This document details the steps required to be taken in order for a new release 
 
 ### Release Naming Conventions
 The ZoneMinder project uses the following triple dotted notation for release names:
+
 1. a.bb.c where "a" is the major release, "bb" is the minor release, and "c" is the micro release.
 1. Release candidates shall append the suffix "-rcX" where "X" is the next available integer, starting with 1.
 
