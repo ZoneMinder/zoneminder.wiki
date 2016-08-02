@@ -3,6 +3,11 @@
 ## Overview
 This document details the steps required to be taken in order for a new release to be made.  Release versions always take the form x.xx.x. For example, 1.30.0.
 
+### Prerequisites
+1. Install github-changelog-generator https://github.com/skywinder/github-changelog-generator
+1. Generate your own github token https://github.com/settings/tokens/new
+1. The ZoneMinder github project is already on your local drive and "upstream" points to the main repository.
+
 ### User Forum
 1. Create a new forum topic titled "ZoneMinder x.xx.x"
 1. Review existing forums topics and consider archiving the oldest version
@@ -10,12 +15,19 @@ This document details the steps required to be taken in order for a new release 
 ### Create a local release branch
 1. git checkout master
 1. git pull upstream master
-1. Bump the file "version" in the root project folder
+1. Bump the file "version" in the root project folder to x.xx.x
 1. git add .
 1. git commit -m "Bump version to x.xx.x"
 1. git push upstream master
 1. git checkout -b release-x.xx.x
-1. RELEASE: git tag -a vX.XX.X RELEASE CANDIDATE: git tag -a vX.XX.X-rcX
+1. Create a tag before pushing upstream
+
+### Create a new tag
+1. Use this command for release candidates: git tag -a vX.XX.X-rcX
+1. Use this command for final release: git tag -a vX.XX.X
+1. git push 
+1. Make sure and set the "-a" annotate flag or Steve will bug you
+1. If the tag already exists, use the "-f" flag to force the update
 1. git push upstream release-x.xx.x
 
 ### Generate the Release Notes
