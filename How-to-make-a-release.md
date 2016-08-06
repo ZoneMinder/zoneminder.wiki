@@ -18,6 +18,13 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 1. Create a new forum topic titled "ZoneMinder _a_._bb_._c_"
 1. Review existing forums topics and consider archiving the oldest
 
+### Github Forum
+1. Create a new Issue topic titled "Release _a_._bb_._c_"
+1. Identify any remaining issues that must be resolved before release
+1. Attempt to assign developers to each remaining issue
+1. Invite others to discuss 
+1. Make a reminder that any issue not discussed in this thread shall be considered not eligible for the next release and will be dealt with following release.
+
 ### Create a local release branch
 1. Make sure you are in the master branch  
 ```   git checkout master```
