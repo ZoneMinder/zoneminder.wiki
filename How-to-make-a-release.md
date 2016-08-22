@@ -30,7 +30,10 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 ```   git checkout master```
 1. Make sure your local master branch is up to date  
 ```   git pull upstream master```
-1. Bump the file "version" in the root project folder to a.bb.c  
+1. Create the file db/zm_update-_a_._bb_._c_.sql if it does not already exist. Use the contents of db/zm_update-1.30.0.sql as an example.  
+```   cp db/zm_update-1.30.0.sql db/zm_update-a.bb.c.sql```  
+```   vi db/zm_update-a.bb.c.sql```  
+1. Bump the file "version" in the root project folder to _a_._bb_._c_  
 ```   vi version```
 1. Commit changes  
 ```   git add .
