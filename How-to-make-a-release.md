@@ -34,7 +34,7 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 ```   cp db/zm_update-1.30.0.sql db/zm_update-a.bb.c.sql```  
 ```   vi db/zm_update-a.bb.c.sql```  
 1. Bump the file "version" in the root project folder to _a_._bb_._c_  
-```   vi version```
+```   echo a.bb.c > version```
 1. Commit changes  
 ```   git add .
    git commit -m "Bump version to a.bb.c"```
