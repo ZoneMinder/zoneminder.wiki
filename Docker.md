@@ -16,7 +16,7 @@ At the end of the example, you'll be able to access the ZoneMinder container via
 
     * The -P flag forwards any ports that are `EXPOSE`'d in the Dockerfile (80 and 22).
     * The -d flag detaches the container and runs it in the background.
-    * The -t flag tells docker which container to run.
+    * The -t flag tells docker to allocate a pseudo TTY.
 
 3. Find out which ports your container is listening on.  You can now access ZoneMinder, via ssh or http, on the ports listed in those last two commands.
 
