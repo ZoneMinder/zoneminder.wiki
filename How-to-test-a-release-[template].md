@@ -79,7 +79,6 @@ These tests where performed using recent versions of the following browsers:<br>
 \- [ ] X10 - verify basic communication with an x10 device<br>
 \- [ ] E-mail – verify events are sent through e-mail<br>
 \- [ ] Upload – verify events are uploaded<br>
-\- [ ] eyeZm – verify this works<br>
 \- [ ] Cambozola – verify from Internet Explorer<br>
 
 
