@@ -18,6 +18,12 @@ At the end of the example, you'll be able to access the ZoneMinder container via
     * The -d flag detaches the container and runs it in the background.
     * The -t flag tells docker to allocate a pseudo TTY.
 
+Or if you are using [nginx-proxy](https://github.com/jwilder/nginx-proxy) don't forget to set ``VIRTUAL_HOST`` environment with your domain where you want to deploy zoneminder
+
+```
+CID=$(docker run -e VIRTUAL_HOST=zm.yourdomain.com -P -d -t ylejohnson/release-1.27)
+```
+
 3. Find out which ports your container is listening on.  You can now access ZoneMinder, via ssh or http, on the ports listed in those last two commands.
 
 ```bash
