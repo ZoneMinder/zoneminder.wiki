@@ -36,43 +36,23 @@ kjohnson@lxc01:~/$ sudo docker port $CID 80
 ### Testing changes
 In this example we will use docker to build a new zoneminder 'image' for each change that we make, in order to test our code in a clean environment.
 
-We will clone a fork of the zoneminder repo, edit the dockerfile to point to our fork of the code on github, make changes, push them to our fork, and then build from the local dockerfile - against our fork of the zoneminder repo.
+We will clone a fork of the zoneminder repo, make changes, and then build from the local Dockerfile - against our clone of the zoneminder repo.
 
 1. Clone your fork of the ZoneMinder repo
 `git clone git@github.com:kylejohnson/ZoneMinder.git`
 
-2. Edit the Dockerfile to point to our fork
+2. Checkout the relevant branch
 ```
-kjohnson@lxc01:~/ZoneMinder$ git diff Dockerfile
-diff --git a/Dockerfile b/Dockerfile
-index 32cab3e..2466dff 100644
---- a/Dockerfile
-+++ b/Dockerfile
-@@ -15,11 +15,14 @@ RUN apt-get upgrade -y
- RUN apt-get install -y build-essential libmysqlclient-dev libssl-dev libbz2-dev libpcre3-dev libdbi-perl libarchive-zip-perl libdate-manip-perl libdevice-serialport-perl libmime-perl libpcre3 libwww-
- 
- # Grab the latest ZoneMinder code
--RUN git clone https://github.com/ZoneMinder/ZoneMinder.git
-+RUN git clone https://github.com/kylejohnson/ZoneMinder.git
- 
- # Change into the ZoneMinder directory
- WORKDIR ZoneMinder
- 
-+# Check out the release-1.27 branch
-+RUN git checkout release-1.27
-+
- # Setup the ZoneMinder build environment
- RUN aclocal && autoheader && automake --force-missing --add-missing && autoconf
+kjohnson@lxc01:~/ZoneMinder$ git checkout my_feature_branch
 ```
 
-3. Make changes and push to your fork.  In this case I am testing different popup sizes for the flat skin.
+3. Make changes locally, no need to push or commit.  In this case I am testing different popup sizes for the flat skin.
 ```
 git add web/skins/flat/js/skin.js
 git commit -m 'Fix popup sizes in flat skins.  Fixes #331'
-git push origin release-1.27
 ```
 
-4. Build the local Dockerfile, which points to our fork.
+4. Build the local Dockerfile in our fork.
 sudo docker build -t='kylejohnson/release-1.27-flat' .
 
 5. Run the built docker image
