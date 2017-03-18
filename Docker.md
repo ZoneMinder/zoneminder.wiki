@@ -39,7 +39,9 @@ In this example we will use docker to build a new zoneminder 'image' for each ch
 We will clone a fork of the zoneminder repo, make changes, and then build from the local Dockerfile - against our clone of the zoneminder repo.
 
 1. Clone your fork of the ZoneMinder repo
-`git clone git@github.com:kylejohnson/ZoneMinder.git`
+```
+git clone git@github.com:kylejohnson/ZoneMinder.git
+```
 
 2. Checkout the relevant branch
 ```
