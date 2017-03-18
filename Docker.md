@@ -6,13 +6,13 @@ At the end of the example, you'll be able to access the ZoneMinder container via
 
 1.  Build the ZoneMinder image.  This may take a while.
 
-        sudo docker build -t='kylejohnson/release-1.27' github.com/ZoneMinder/ZoneMinder
+        docker build -t='kylejohnson/release-1.27' github.com/ZoneMinder/ZoneMinder
 
     The -t flag allows you to 'tag' your image. In this example, I am building a container for myself, for use with the 1.27 release.
 
 2. Run (start) the ZoneMinder container.
 
-        CID=$(sudo docker run -P -d -t kylejohnson/release-1.27)
+        CID=$(docker run -P -d -t kylejohnson/release-1.27)
 
     * The -P flag forwards any ports that are `EXPOSE`'d in the Dockerfile (80 and 22).
     * The -d flag detaches the container and runs it in the background.
@@ -27,9 +27,9 @@ CID=$(docker run -e VIRTUAL_HOST=zm.yourdomain.com -P -d -t ylejohnson/release-1
 3. Find out which ports your container is listening on.  You can now access ZoneMinder, via ssh or http, on the ports listed in those last two commands.
 
 ```bash
-kjohnson@lxc01:~/$ sudo docker port $CID 22
+kjohnson@lxc01:~/$ docker port $CID 22
 0.0.0.0:49155
-kjohnson@lxc01:~/$ sudo docker port $CID 80
+kjohnson@lxc01:~/$ docker port $CID 80
 0.0.0.0:49156
 ```
 
@@ -53,17 +53,21 @@ git commit -m 'Fix popup sizes in flat skins.  Fixes #331'
 ```
 
 4. Build the local Dockerfile in our fork.
-sudo docker build -t='kylejohnson/release-1.27-flat' .
+```
+docker build -t='kylejohnson/release-1.27-flat' .
+```
 
 5. Run the built docker image
-`CID=$(sudo docker run -P -d -t kylejohnson/release-1.27-flat)`
+```bash
+CID=$(docker run -P -d -t kylejohnson/release-1.27-flat)
+```
 
 6. See which port it is listening on
-`
-sudo docker port $CID 80
+```bash
+docker port $CID 80
 0.0.0.0:49158
-`
+```
 
-7. Test your changes by connecting to that host on port 49158
+7. Test your changes by connecting to that host on port `49158`
     
 8. Looks good?  Create a pull request from your fork to master.
