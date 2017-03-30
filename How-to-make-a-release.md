@@ -36,8 +36,8 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 1. Bump the file "version" in the root project folder to _a_._bb_._c_  
 ```   echo a.bb.c > version```
 1. Commit changes  
-```   git add .
-   git commit -m "Bump version to a.bb.c"```
+```   git add .```
+```   git commit -m "Bump version to a.bb.c"```
 1. Update the master branch with the new version  
 ```   git push upstream master```
 1. Create a new release branch  
