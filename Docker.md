@@ -21,7 +21,7 @@ At the end of the example, you'll be able to access the ZoneMinder container via
 Or if you are using [nginx-proxy](https://github.com/jwilder/nginx-proxy) don't forget to set ``VIRTUAL_HOST`` environment with your domain where you want to deploy zoneminder
 
 ```
-CID=$(docker run -e VIRTUAL_HOST=zm.yourdomain.com -P -d -t ylejohnson/release-1.27)
+CID=$(docker run -e VIRTUAL_HOST=zm.yourdomain.com -P -d -t kylejohnson/release-1.27)
 ```
 
 3. Find out which ports your container is listening on.  You can now access ZoneMinder over http, on the port output by the following command:
