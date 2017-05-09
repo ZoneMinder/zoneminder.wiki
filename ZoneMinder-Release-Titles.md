@@ -2,6 +2,7 @@
 This page represents the Metallica-themed releases used by the current and past releases of ZoneMinder. When creating a new release, please add that name to this list so we know which names have been taken.
 
 ### Used ZoneMinder Release Names
+The Frayed Ends of Sanity 1.30.4  
 Turn the Page 1.30.3  
 The Unforgiven 1.30.2  
 The Day that Never Comes 1.30.0  
