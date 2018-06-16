@@ -23,5 +23,5 @@ __Email__: admin@raid6.com.au
 
 #### [ConnorTechnology](http://www.connortechnology.com)
 
-__Location__: Toronto, Ontario, Canada
+__Location__: Toronto, Ontario, Canada  
 __Email__: iconnor@connortechnology.com  
