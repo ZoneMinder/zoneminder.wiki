@@ -57,12 +57,10 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 ```   git push --tags upstream master```
 
 ### Generate the Release Notes
-1. Clone the github-changelog-generator project  
-```   git clone https://github.com/skywinder/github-changelog-generator```
-1. Change into the bin subfolder  
-``` cd github-changelog-generator/bin```
+1. Install github_changelog_generator (required Ruby)   
+```   gem install github_changelog_generator```
 1. Run the generator with the following command  
-```   github_changelog_generator -o ../CHANGELOG.md -t <your github token> --no-issues --future-release a.bb.c --release-branch master ZoneMinder/ZoneMinder```
+```   github_changelog_generator -o ../CHANGELOG.md -t <your github token> --no-issues --since-tag d.ee.f --future-release a.bb.c --release-branch master ZoneMinder/ZoneMinder```
 
 ### Create a new Release on the github site
 1. Go to https://github.com/ZoneMinder/ZoneMinder/releases/new
