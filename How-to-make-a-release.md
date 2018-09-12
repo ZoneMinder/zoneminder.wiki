@@ -25,7 +25,7 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 1. Invite others to discuss 
 1. Make a reminder that any issue not discussed in this thread shall be considered not eligible for the next release and will be dealt with following release.
 
-### Create a local release branch
+### Create a local release branch [OBSOLETE]
 1. Make sure you are in the master branch  
 ```   git checkout master```
 1. Make sure your local master branch is up to date  
@@ -53,6 +53,8 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 1. If the tag already exists, use the "-f" flag to force the update
 1. Push the new branch with tag upstream  
 ```   git push upstream release-a.bb.c```
+1. Verify the new tag is present on github.com. If it does not, force it with  
+```   git push --tags upstream master```
 
 ### Generate the Release Notes
 1. Clone the github-changelog-generator project  
