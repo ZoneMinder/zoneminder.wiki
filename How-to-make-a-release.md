@@ -53,7 +53,7 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 1. If the tag already exists, use the "-f" flag to force the update
 1. Push the new branch with tag upstream  
 ```   git push upstream release-a.bb.c```
-1. Verify the new tag is present on github.com. If it does not, force it with  
+1. Verify the new tag is present on github.com. If it is not, force it with  
 ```   git push --tags upstream master```
 
 ### Generate the Release Notes
