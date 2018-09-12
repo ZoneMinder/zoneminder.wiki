@@ -25,7 +25,7 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 1. Invite others to discuss 
 1. Make a reminder that any issue not discussed in this thread shall be considered not eligible for the next release and will be dealt with following release.
 
-### Create a local release branch [OBSOLETE]
+### Create a local release branch [SKIP - OBSOLETE]
 1. Make sure you are in the master branch  
 ```   git checkout master```
 1. Make sure your local master branch is up to date  
