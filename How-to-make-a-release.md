@@ -61,6 +61,7 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 ```   gem install github_changelog_generator```
 1. Run the generator with the following command  
 ```   github_changelog_generator -o ../CHANGELOG.md -t <your github token> --no-issues --since-tag d.ee.f --future-release a.bb.c --release-branch master ZoneMinder/ZoneMinder```
+1. You may have to set `--max-issues NUM` to prevent Github from crying about abuse    
 
 ### Create a new Release on the github site
 1. Go to https://github.com/ZoneMinder/ZoneMinder/releases/new
