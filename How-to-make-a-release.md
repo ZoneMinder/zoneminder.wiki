@@ -1,5 +1,3 @@
-## CURRENTLY UNDER CONSTRUCTION
-
 ## Overview
 This document details the steps required to be taken in order for a new release to be made. These steps have been made as basic and as complete as possible because sometimes I forget the steps and need reminding.
 
