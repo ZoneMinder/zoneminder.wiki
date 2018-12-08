@@ -5,14 +5,13 @@ This document details the steps required to be taken in order for a new release 
 The ZoneMinder project uses the following triple dotted notation for release names:
 
 1. _a_._bb_._c_ where "a" is the major release, "bb" is the minor release, and "c" is the micro release. **Releases must always have a micro release value.** Do not neglect this.
-1. Release candidates shall append the suffix "-rcX" where "X" is the next available integer, starting with 1.
 
 ### Prerequisites
 1. Install github-changelog-generator https://github.com/skywinder/github-changelog-generator
 1. Generate your own github token https://github.com/settings/tokens/new
 1. The ZoneMinder github project is already on your local drive and "upstream" points to the main repository.
 
-### User Forum
+### User Forum - Major Releases Only
 1. Create a new forum topic titled "ZoneMinder _a_._bb_._c_"
 1. Review existing forums topics and consider archiving the oldest
 
@@ -23,7 +22,7 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 1. Invite others to discuss 
 1. Make a reminder that any issue not discussed in this thread shall be considered not eligible for the next release and will be dealt with following release.
 
-### Create a local release branch [SKIP - OBSOLETE]
+### Create the release
 1. Make sure you are in the master branch  
 ```   git checkout master```
 1. Make sure your local master branch is up to date  
@@ -38,13 +37,11 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 ```   git commit -m "Bump version to a.bb.c"```
 1. Update the master branch with the new version  
 ```   git push upstream master```
-1. Create a new release branch  
+1. Create a new release branch [OPTIONAL] 
 ```   git checkout -b release-a.bb.c```
 1. Create a tag **before** pushing upstream  
 
 ### Create a new tag
-1. To create a new Release Candidate:  
-```   git tag -a a.bb.c-rcX```
 1. To create a new Release:  
 ```   git tag -a a.bb.c```
 1. Make sure and set the "-a" annotate flag or Steve will bug you
@@ -72,4 +69,5 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 1. Get Kyle to bump the version at http://update.zoneminder.com/version.txt
 1. Make a Release announcement on Facebook
 1. Make a Release announcement on Twitter
+1. Create a new blog entry on [zoneminder.github.io](https://github.com/ZoneMinder/zoneminder.github.io/tree/master/_posts) then update zoneminder.com when changes look correct.
 
