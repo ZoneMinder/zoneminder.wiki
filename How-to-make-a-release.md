@@ -37,7 +37,7 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 ```   git commit -m "Bump version to a.bb.c"```
 1. Update the master branch with the new version  
 ```   git push upstream master```
-1. Create a new release branch [OPTIONAL] 
+1. Create a new release branch [OPTIONAL]  
 ```   git checkout -b release-a.bb.c```
 1. Create a tag **before** pushing upstream  
 
