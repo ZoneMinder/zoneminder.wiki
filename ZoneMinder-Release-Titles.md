@@ -2,6 +2,7 @@
 This page represents the Metallica-themed releases used by the current and past releases of ZoneMinder. When creating a new release, please add that name to this list so we know which names have been taken.
 
 ### Used ZoneMinder Release Names
+And Justice for All 1.32.3
 Tuesday's Gone 1.32.2  
 Turn the Page 1.32.1  
 Nothing Else Matters 1.32.0  
