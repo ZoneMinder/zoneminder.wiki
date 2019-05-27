@@ -8,8 +8,8 @@ The ZoneMinder project uses the following triple dotted notation for release nam
 
 ### Prerequisites
 1. Install github-changelog-generator https://github.com/skywinder/github-changelog-generator
-1. Generate your own github token https://github.com/settings/tokens/new
-**This token needs repo:status and public_repo permissions.
+1. Generate your own github token https://github.com/settings/tokens/new .
+**This token needs repo:status and public_repo permissions.**
 1. The ZoneMinder github project is already on your local drive and "upstream" points to the main repository.
 
 ### User Forum - Major Releases Only
