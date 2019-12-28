@@ -56,7 +56,7 @@ This token needs repo:status and public_repo permissions.
 1. Install github_changelog_generator (required Ruby)   
 ```   gem install github_changelog_generator```
 1. Run the generator with the following command  
-```   github_changelog_generator -o ../CHANGELOG.md -t <your github token> --no-issues --since-tag d.ee.f --future-release a.bb.c --release-branch master ZoneMinder/ZoneMinder```
+```   github_changelog_generator -u ZoneMinder -p zoneminder -t <your github token> -o CHANGELOG.md --no-issues --since-tag d.ee.f --future-release a.bb.c --release-branch master```
 1. You may have to set `--max-issues NUM` to prevent Github from crying about abuse    
 
 ### Create a new Release on the github site
