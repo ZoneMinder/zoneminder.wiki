@@ -28,7 +28,7 @@ This token needs repo:status and public_repo permissions.
 ```   git checkout master```
 1. Make sure your local master branch is up to date  
 ```   git pull upstream master```
-1. Create the file db/zm_update-_a_._bb_._c_.sql if it does not already exist. Use the contents of db/zm_update-1.30.0.sql as an example.  
+1. Double check to see if you need to create the file db/zm_update-_a_._bb_._c_.sql.  If no database changes are required then we do not need this file. Use the contents of db/zm_update-1.30.0.sql as an example.  
 ```   cp db/zm_update-1.30.0.sql db/zm_update-a.bb.c.sql```  
 ```   vi db/zm_update-a.bb.c.sql```  
 1. Bump the file "version" in the root project folder to _a_._bb_._c_  
@@ -36,21 +36,25 @@ This token needs repo:status and public_repo permissions.
 1. Commit changes  
 ```   git add .```
 ```   git commit -m "Bump version to a.bb.c"```
-1. Update the master branch with the new version  
-```   git push upstream master```
-1. Create a new release branch [OPTIONAL]  
+1. Create a new release branch if this is a new major release
 ```   git checkout -b release-a.bb.c```
-1. Create a tag **before** pushing upstream  
+1. Update the release branch with the new version  
+```   git push upstream release-a.bb```
+1. Create a tag **before** pushing upstream
 
 ### Create a new tag
 1. To create a new Release:  
 ```   git tag -a a.bb.c```
 1. Make sure and set the "-a" annotate flag or Steve will bug you
 1. If the tag already exists, use the "-f" flag to force the update
-1. Push the new branch with tag upstream  
-```   git push upstream master```
+1. Push the new branch with tag to release branch  
+```   git push upstream release-a.bb```
 1. Verify the new tag is present on github.com. If it is not, force it with  
 ```   git push --tags upstream master```
+1. Don't forget to merge the changes to master.
+```   git checkout master```
+```   git merge release-a.bb```
+```   git push upstream master```
 
 ### Generate the Release Notes
 1. Install github_changelog_generator (required Ruby)   
